@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YSL Beauty</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <nav class="navbar">
+        <div class="logo">✨ YSL Beauty</div>
+        <ul class="nav-links">
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#">Produits</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Prix total : <span id="total-price">0</span> DT</h1>
+    </header>
+
+    <main class="products">
+
+        <div class="card">
+            <img src="https://www.lamode.tn/39193-large_default/rouge-a-levres-yves-saint-laurent-pur-couture-the-mat.webp" alt="Rouge à Lèvres YSL">
+            <h2>Rouge à Lèvres YSL</h2>
+            <p class="desc">Rouge Pur Couture</p>
+            <p class="price">135</p><span> DT</span>
+            
+            <div class="controls">
+                <button class="plus">+</button>
+                <span class="qty">0</span>
+                <button class="minus">-</button>
+            </div>
+
+            <div class="actions">
+                <button class="delete">Supprimer</button>
+                <button class="like">♥</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://www.splendide-gold.tn/8008-large_default/yves-saint-laurent-all-hours-glow.jpg" alt="Fond de Teint YSL">
+            <h2>Fond de Teint YSL</h2>
+            <p class="desc">All Hours Foundation</p>
+            <p class="price">210</p><span> DT</span>
+            
+            <div class="controls">
+                <button class="plus">+</button>
+                <span class="qty">0</span>
+                <button class="minus">-</button>
+            </div>
+
+            <div class="actions">
+                <button class="delete">Supprimer</button>
+                <button class="like">♥</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXYuBzm2q24ht-RHLVDg2h-7X-pKHdwTWgVBuGeGzEJJLWFceZSu9yto4&s=10" alt="Parfum YSL Libre">
+            <h2>Parfum YSL Libre</h2>
+            <p class="desc">Eau de Parfum 50ml</p>
+            <p class="price">380</p><span> DT</span>
+            
+            <div class="controls">
+                <button class="plus">+</button>
+                <span class="qty">0</span>
+                <button class="minus">-</button>
+            </div>
+
+            <div class="actions">
+                <button class="delete">Supprimer</button>
+                <button class="like">♥</button>
+            </div>
+        </div>
+
+    </main>
+
+    <section class="checkout">
+        <h2>Passer votre commande</h2>
+        <form class="order-form">
+            
+            <div class="form-group">
+                <label>Nom et Prénom :</label>
+                <input type="text" class="input-name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Adresse :</label>
+                <input type="text" class="input-address" required>
+            </div>
+
+            <div class="form-group">
+                <label>Téléphone :</label>
+                <input type="tel" class="input-phone" required>
+            </div>
+
+            <button type="submit">Confirmer la commande</button>
+        </form>
+        <p class="message"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
